@@ -1,5 +1,8 @@
 [package]
-name = "baseview-truce"
+# The vizia flavour of this release (scripts/release-vizia.sh), named
+# `baseview` so a [patch] on the baseview vizia pins can substitute it.
+# Never published.
+name = "baseview"
 version = "0.2.1"
 authors = [
     "Mahae Koh <mahae@truce.audio>",
